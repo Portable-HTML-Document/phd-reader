@@ -1,0 +1,42 @@
+{
+  "name": "phd-reader",
+  "version": "1.0.0",
+  "description": "A reader for .phd files.",
+  "license": "ISC",
+  "author": "Alison Davi Jastrenski <alisondavi@hotmail.com>",
+  "homepage": "https://github.com/Portable-HTML-Document/phd-reader",
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder",
+    "build-win": "electron-builder --win",
+    "build-linux": "electron-builder --linux"
+  },
+  "devDependencies": {
+    "electron": "^41.1.1",
+    "electron-builder": "^26.15.3"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "unzipper": "^0.12.3"
+  },
+  "build": {
+    "appId": "io.github.portable-html-document.phd-reader",
+    "productName": "phd-reader",
+    "linux": {
+      "target": [
+        "deb"
+      ],
+      "icon": "assets/linux/icons",
+      "category": "Utility"
+    },
+    "win": {
+      "target": "nsis",
+      "icon": "assets/icon.ico"
+    },
+    "directories": {
+      "output": "dist"
+    }
+  }
+}
